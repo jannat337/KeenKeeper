@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Emma Wilson",
+    "picture": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+    "email": "emma.wilson@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["FAMILY"],
+    "bio": "Former colleague turned close friend. We bonded over late-night project deadlines and have stayed close ever since.",
+    "goal": 30,
+    "next_due_date": "Feb 27, 2026"
+  },
+  {
+    "id": 2,
+    "name": "David Kim",
+    "picture": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+    "email": "david.kim@example.com",
+    "days_since_contact": 12,
+    "status": "almost due",
+    "tags": ["WORK"],
+    "bio": "College roommate and gym buddy. Always there when I need honest advice or a solid workout partner.",
+    "goal": 14,
+    "next_due_date": "May 28, 2026"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Nakamura",
+    "picture": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+    "email": "lisa.n@example.com",
+    "days_since_contact": 4,
+    "status": "on-track",
+    "tags": ["WORK"],
+    "bio": "Design sync partner and close mentor. She pushed me to think bigger about my career and creative work.",
+    "goal": 7,
+    "next_due_date": "May 25, 2026"
+  },
+  {
+    "id": 4,
+    "name": "James Wright",
+    "picture": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+    "email": "james.w@example.com",
+    "days_since_contact": 32,
+    "status": "overdue",
+    "tags": ["HOBBY", "TRAVEL"],
+    "bio": "Biking enthusiast I met during a cross-country trip. We have explored three countries together since then.",
+    "goal": 15,
+    "next_due_date": "Apr 12, 2026"
+  },
+  {
+    "id": 5,
+    "name": "Aisha Patel",
+    "picture": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=150",
+    "email": "aisha.patel@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["COLLEGE", "CLOSE FRIEND"],
+    "bio": "My roommate from sophomore year. The most creative person I know, always pushing me to try new things.",
+    "goal": 14,
+    "next_due_date": "Jun 5, 2026"
+  },
+  {
+    "id": 6,
+    "name": "Marcus Johnson",
+    "picture": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+    "email": "marcus.j@example.com",
+    "days_since_contact": 19,
+    "status": "almost due",
+    "tags": ["WORK", "HOBBY"],
+    "bio": "We met at a hackathon and have been collaborating on side projects ever since. Brilliant problem solver.",
+    "goal": 21,
+    "next_due_date": "Jun 1, 2026"
+  },
+  {
+    "id": 7,
+    "name": "Sarah Chen",
+    "picture": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150",
+    "email": "sarah.chen@example.com",
+    "days_since_contact": 11,
+    "status": "almost due",
+    "tags": ["FAMILY", "COLLEGE"],
+    "bio": "My cousin who lives across the country. Despite the distance, we talk often and visit each other twice a year.",
+    "goal": 14,
+    "next_due_date": "May 25, 2026"
+  },
+  {
+    "id": 8,
+    "name": "Ryan O'Brien",
+    "picture": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=150",
+    "email": "ryan.obrien@example.com",
+    "days_since_contact": 88,
+    "status": "overdue",
+    "tags": ["WORK"],
+    "bio": "Old coworker from my startup days. We built something special together and I always treasure those memories.",
+    "goal": 45,
+    "next_due_date": "Mar 1, 2026"
+  },
+  {
+    "id": 9,
+    "name": "Olivia Martinez",
+    "picture": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150",
+    "email": "olivia.m@example.com",
+    "days_since_contact": 6,
+    "status": "on-track",
+    "tags": ["COLLEGE", "TRAVEL"],
+    "bio": "Met during a semester abroad in Barcelona. We have kept in touch ever since and try to travel together yearly.",
+    "goal": 14,
+    "next_due_date": "Jun 3, 2026"
+  },
+  {
+    "id": 10,
+    "name": "Tom Baker",
+    "picture": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150",
+    "email": "tom.baker@example.com",
+    "days_since_contact": 25,
+    "status": "almost due",
+    "tags": ["WORK", "MENTOR"],
+    "bio": "My first mentor in the industry. His guidance shaped the way I approach problems and lead teams today.",
+    "goal": 30,
+    "next_due_date": "Jun 15, 2026"
+  }
+]
